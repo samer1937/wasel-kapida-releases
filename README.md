@@ -2,8 +2,8 @@
 
 هذا المستودع مخصص فقط لتوزيع ملف التثبيت الرسمي لتطبيق **WASEL KAPIDA** على هواتف أندرويد (لا يحتوي على الشفرة المصدرية).
 
-- **رابط التحميل المباشر لآخر نسخة (Android APK):**
-  https://github.com/samer1937/wasel-kapida-releases/releases/latest/download/WASEL-KAPIDA-Android.apk
+- **رابط التحميل المباشر لآخر نسخة (Android APK — v1.0.6):**
+  https://raw.githubusercontent.com/samer1937/wasel-kapida-releases/main/WASEL-KAPIDA-Android.apk
 - **الموقع والتطبيق المباشر (ويب / آيفون / أندرويد):**
   https://wasel-kapida.vercel.app
 
