@@ -1,0 +1,8 @@
+{
+  "version": "1.0.6",
+  "versionCode": 7,
+  "apkUrl": "https://raw.githubusercontent.com/samer1937/wasel-kapida-releases/main/WASEL-KAPIDA-Android.apk",
+  "releaseNotesAr": "أحدث نسخة رسمية من تطبيق WASEL KAPIDA مع تحسينات الأداء والإشعارات والرادار.",
+  "releaseNotesTr": "WASEL KAPIDA resmi güncel sürüm — performans, bildirim ve radar iyileştirmeleri.",
+  "releaseNotesEn": "Latest official WASEL KAPIDA Android build with performance, push & radar upgrades."
+}
